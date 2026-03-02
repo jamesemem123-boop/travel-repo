@@ -1,0 +1,5 @@
+about5.html
+images/
+# *.txt
+index[0-3].txt
+index[a-c].txt
